@@ -120,6 +120,13 @@ skill came from. Path column below is relative to the repo root.
 |---|---|---|---|
 | find-skills | `skills/vercel-labs/find-skills` | Finds installable agent skills on skills.sh through the Skills CLI (`npx skills find`) and checks install count, source and stars before recommending one. | 2026-12-17 |
 
+## makeitezzz555 — https://github.com/MakeItEzzz555/Gridline
+
+| Skill Name | Path | Description | Last Updated |
+|---|---|---|---|
+| architectural-drawing-generation | `skills/makeitezzz555/architectural-drawing-generation` | Draws floor plans from one JSON building spec: DXF, PDF, and door/window/room schedules, with ISO 13567 or NCS layers, an ISO sheet frame and title block, and a geometry check. Needs Python with ezdxf, matplotlib and pypdf. | 2026-12-17 |
+| drawing-qa | `skills/makeitezzz555/drawing-qa` | Reviews a drawing set for title blocks, dimensions, tags, schedules, cross-sheet consistency and print readability. | 2026-12-17 |
+
 ## vitep — authored in this hub
 
 | Skill Name | Path | Description | Last Updated |
