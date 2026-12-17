@@ -114,6 +114,12 @@ skill came from. Path column below is relative to the repo root.
 |---|---|---|---|
 | i-have-adhd | `skills/ayghri/i-have-adhd` | Shapes output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Explicit invocation only (`/i-have-adhd`); stays on until "stop adhd mode". | 2026-10-27 |
 
+## vercel-labs — https://github.com/vercel-labs/skills
+
+| Skill Name | Path | Description | Last Updated |
+|---|---|---|---|
+| find-skills | `skills/vercel-labs/find-skills` | Finds installable agent skills on skills.sh through the Skills CLI (`npx skills find`) and checks install count, source and stars before recommending one. | 2026-12-17 |
+
 ## vitep — authored in this hub
 
 | Skill Name | Path | Description | Last Updated |
