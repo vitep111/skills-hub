@@ -127,6 +127,20 @@ skill came from. Path column below is relative to the repo root.
 | architectural-drawing-generation | `skills/makeitezzz555/architectural-drawing-generation` | Draws floor plans from one JSON building spec: DXF, PDF, and door/window/room schedules, with ISO 13567 or NCS layers, an ISO sheet frame and title block, and a geometry check. Needs Python with ezdxf, matplotlib and pypdf. | 2026-12-17 |
 | drawing-qa | `skills/makeitezzz555/drawing-qa` | Reviews a drawing set for title blocks, dimensions, tags, schedules, cross-sheet consistency and print readability. | 2026-12-17 |
 
+## miqdadbadjuber — https://github.com/miqdadbadjuber/anti-slop
+
+v4.1.5, commit `0989b09`, MIT.
+
+| Skill Name | Path | Description | Last Updated |
+|---|---|---|---|
+| antislop | `skills/miqdadbadjuber/antislop` | Core anti-AI-slop filter for UI, web pages, user-facing copy and code comments. Install alongside any of the other antislop skills. | 2026-12-23 |
+| antislop-ui | `skills/miqdadbadjuber/antislop-ui` | Layout, color, components, decoration, motion and page performance. Load with the core. | 2026-12-23 |
+| antislop-copywriting | `skills/miqdadbadjuber/antislop-copywriting` | Headlines, CTAs, tone, fake stats and anti-AI writing patterns. Load with the core. | 2026-12-23 |
+| antislop-code | `skills/miqdadbadjuber/antislop-code` | Removes AI-slop code comments, keeps useful ones, never touches the code. Load with the core. | 2026-12-23 |
+| antislop-human | `skills/miqdadbadjuber/antislop-human` | Accessibility: contrast (with checker script), keyboard, focus and states. Load with the core. | 2026-12-23 |
+| antislop-layoutmobile | `skills/miqdadbadjuber/antislop-layoutmobile` | Reflow across screen sizes: breakpoints, grids, overflow, tap targets. Load with the core. | 2026-12-23 |
+| antislop-pixel | `skills/miqdadbadjuber/antislop-pixel` | Rebuilds a web UI from screenshots, a live link or a recording, or extracts a `design.md`. Needs Python (playwright, pillow, numpy, scipy), Chromium, and ffmpeg for recordings. | 2026-12-23 |
+
 ## vitep — authored in this hub
 
 | Skill Name | Path | Description | Last Updated |
